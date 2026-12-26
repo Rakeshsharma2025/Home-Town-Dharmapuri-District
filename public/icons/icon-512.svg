@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg512" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="48%" stop-color="#111e36"/>
+      <stop offset="100%" stop-color="#0a2936"/>
+    </linearGradient>
+    <radialGradient id="sun512" cx="50%" cy="36%" r="44%">
+      <stop offset="0%" stop-color="#fcd34d" stop-opacity="0.92"/>
+      <stop offset="50%" stop-color="#f59e0b" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold512" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="55%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+    <linearGradient id="water512" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="50%" stop-color="#bae6fd"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bg512)"/>
+  <rect x="18" y="18" width="476" height="476" rx="94" fill="none" stroke="#fbbf24" stroke-opacity="0.18" stroke-width="4"/>
+  <circle cx="256" cy="192" r="185" fill="url(#sun512)"/>
+  <circle cx="256" cy="184" r="68" fill="#fbbf24" opacity="0.18"/>
+  <!-- Stars -->
+  <circle cx="118" cy="108" r="4" fill="#fde68a" opacity="0.7"/>
+  <circle cx="394" cy="96" r="5" fill="#7dd3fc" opacity="0.65"/>
+  <circle cx="426" cy="168" r="3" fill="#fde68a" opacity="0.55"/>
+  <circle cx="88" cy="182" r="3.5" fill="#34d399" opacity="0.6"/>
+  <!-- Hills -->
+  <path d="M40 356 Q142 232 252 320 T472 292 L472 440 Q472 472 440 472 L72 472 Q40 472 40 440 Z" fill="#065f46" opacity="0.88"/>
+  <path d="M40 378 Q170 302 296 364 T472 346 L472 440 Q472 472 440 472 L72 472 Q40 472 40 440 Z" fill="#064e3b" opacity="0.95"/>
+  <!-- Temple Gopuram -->
+  <g fill="url(#gold512)">
+    <circle cx="256" cy="104" r="10"/>
+    <polygon points="234,142 256,112 278,142"/>
+    <rect x="218" y="144" width="76" height="19" rx="4"/>
+    <rect x="200" y="169" width="112" height="26" rx="5"/>
+    <rect x="182" y="201" width="148" height="30" rx="5"/>
+    <rect x="164" y="237" width="184" height="38" rx="6"/>
+    <rect x="148" y="281" width="216" height="62" rx="8"/>
+    <rect x="228" y="294" width="56" height="49" rx="28" fill="#0b1120"/>
+    <circle cx="192" cy="312" r="6" fill="#0b1120" opacity="0.5"/>
+    <circle cx="320" cy="312" r="6" fill="#0b1120" opacity="0.5"/>
+  </g>
+  <!-- Kaveri Waterfalls -->
+  <path d="M92 376 Q174 342 256 376 T420 376" stroke="url(#water512)" stroke-width="16" stroke-linecap="round" fill="none"/>
+  <path d="M126 414 Q191 388 256 414 T386 414" stroke="#38bdf8" stroke-width="11" stroke-linecap="round" fill="none" opacity="0.88"/>
+  <path d="M168 446 Q212 428 256 446 T344 446" stroke="#bae6fd" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.72"/>
+</svg>

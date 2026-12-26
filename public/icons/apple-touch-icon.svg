@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180">
+  <defs>
+    <linearGradient id="bgA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#0d2a33"/>
+    </linearGradient>
+    <linearGradient id="goldA" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fcd34d"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="180" height="180" fill="url(#bgA)"/>
+  <circle cx="90" cy="68" r="46" fill="#f59e0b" opacity="0.22"/>
+  <g fill="url(#goldA)">
+    <circle cx="90" cy="36" r="4"/>
+    <polygon points="81,52 90,40 99,52"/>
+    <rect x="74" y="54" width="32" height="9" rx="2"/>
+    <rect x="66" y="66" width="48" height="12" rx="2"/>
+    <rect x="58" y="81" width="64" height="15" rx="2"/>
+    <rect x="52" y="99" width="76" height="24" rx="3"/>
+    <rect x="80" y="104" width="20" height="19" rx="10" fill="#0b1120"/>
+  </g>
+  <path d="M32 138 Q61 124 90 138 T148 138" stroke="#38bdf8" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M48 152 Q69 142 90 152 T132 152" stroke="#bae6fd" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.8"/>
+</svg>
